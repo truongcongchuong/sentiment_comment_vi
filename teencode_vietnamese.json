@@ -1,0 +1,813 @@
+{
+  "k": ["không"],
+  "ko": ["không"],
+  "kh": ["không"],
+  "khong": ["không"],
+  "hk": ["không"],
+  "hok": ["không"],
+  "hông": ["không"],
+  "hong": ["không"],
+  "hem": ["không"],
+  "khum": ["không"],
+  "kg": ["không"],
+  "kp": ["không phải"],
+  "kả": ["không"],
+  "khỏg": ["không"],
+  "khomg": ["không"],
+  "khumg": ["không"],
+  "khongg": ["không"],
+
+  "m": ["mình"],
+  "mk": ["mình"],
+  "mik": ["mình"],
+  "mjk": ["mình"],
+  "mìnhh": ["mình"],
+  "mih": ["mình"],
+  "mìh": ["mình"],
+
+  "t": ["tôi", "tao"],
+  "tui": ["tôi", "tao"],
+  "tao": ["tôi"],
+  "ta": ["tôi"],
+  "túi": ["tôi"],
+
+  "b": ["bạn", "em"],
+  "bn": ["bạn", "bao nhiêu"],
+  "bạnn": ["bạn"],
+  "bnớ": ["bạn ơi"],
+  "b ơi": ["bạn ơi"],
+
+  "ny": ["người yêu"],
+  "ngiu": ["người yêu"],
+  "ng iu": ["người yêu"],
+  "gấu": ["người yêu"],
+  "gấu ta": ["người yêu mình"],
+
+  "e": ["em"],
+  "em": ["em"],
+  "emg": ["em gái"],
+  "emtrai": ["em trai"],
+
+  "a": ["anh"],
+  "anh": ["anh"],
+  "ag": ["anh gái"],
+  "atra": ["anh trai"],
+
+  "c": ["chị", "cậu"],
+  "cj": ["chị"],
+  "cậu": ["cậu"],
+
+  "dc": ["được"],
+  "đc": ["được"],
+  "okla": ["được"],
+  "okela": ["được"],
+  "okee": ["được"],
+  "okmen": ["được"],
+
+  "r": ["rồi"],
+  "rùi": ["rồi"],
+  "rồi": ["rồi"],
+  "zồi": ["rồi"],
+  "zồi zùi": ["rồi"],
+
+  "ntn": ["như thế nào"],
+  "ntnao": ["như thế nào"],
+  "nthe": ["như thế"],
+  "nthế": ["như thế"],
+  "nt": ["nhắn tin"],
+  "ntin": ["nhắn tin"],
+  "ib": ["inbox"],
+  "inb": ["inbox"],
+  "mess": ["message"],
+
+  "v": ["vậy"],
+  "z": ["vậy", "gì"],
+  "zậy": ["vậy"],
+  "zay": ["vậy"],
+  "zị": ["vậy"],
+  "zậy á": ["vậy á"],
+
+  "j": ["gì"],
+  "gì": ["gì"],
+  "zì": ["gì"],
+  "ztr": ["gì trời"],
+  "j z tr": ["gì vậy trời"],
+  "j dz tr": ["gì vậy trời"],
+  "ztrr": ["gì trời"],
+
+  "mn": ["mọi người"],
+  "mng": ["mọi người"],
+  "mngơi": ["mọi người ơi"],
+  "ae": ["anh em"],
+  "aee": ["anh em"],
+  "a3": ["anh em"],
+
+  "ctr": ["chưa"],
+  "ckưa": ["chưa"],
+  "chưa": ["chưa"],
+  "chưaaa": ["chưa"],
+
+  "thíck": ["thích"],
+  "thik": ["thích"],
+  "thjk": ["thích"],
+  "thix": ["thích"],
+  "like": ["thích"],
+
+  "iu": ["yêu"],
+  "yêuu": ["yêu"],
+  "thương": ["thương"],
+  "thươg": ["thương"],
+  "thg": ["thương"],
+
+  "đi": ["đi"],
+  "đii": ["đi"],
+  "điii": ["đi"],
+  "điiii": ["đi"],
+  "đi nào": ["đi nào"],
+
+  "thôi": ["thôi"],
+  "thui": ["thôi"],
+  "thoy": ["thôi"],
+  "thôii": ["thôi"],
+
+  "cute phô mai que": ["dễ thương"],
+  "cute": ["dễ thương"],
+  "dth": ["dễ thương"],
+  "dthw": ["dễ thương quá"],
+  "dthuu": ["dễ thương"],
+  "xink": ["xinh"],
+  "xinhh": ["xinh"],
+  "dep": ["đẹp"],
+  "đz": ["đẹp"],
+
+  "sad": ["buồn"],
+  "bùn": ["buồn"],
+  "sz": ["buồn"],
+  "chằm zn": ["trầm cảm"],
+  "chằm zjn": ["trầm cảm"],
+  "trầm zn": ["trầm cảm"],
+
+  "vuii": ["vui"],
+  "vui zẻ": ["vui vẻ"],
+  "vui zẻe": ["vui vẻ"],
+
+  "sp": ["sản phẩm"],
+  "pr": ["sản phẩm"],
+  "shop": ["cửa hàng"],
+  "shiper": ["shipper"],
+  "fs": ["freeship"],
+
+  "freeship": ["miễn phí ship"],
+
+  "crush": ["người mình thích"],
+  "cờ rớt": ["crush"],
+  "ex": ["người yêu cũ"],
+  "ng cũ": ["người yêu cũ"],
+  "fa": ["forever alone", "độc thân"],
+  "f.a": ["forever alone"],
+
+  "đm": ["địt mẹ"],
+  "dm": ["địt mẹ"],
+  "đmm": ["địt mẹ mày"],
+  "dkm": ["địt con mẹ"],
+  "đcm": ["địt con mẹ"],
+
+
+  "hjx": ["huhu"],
+  "huhu": ["huhu"],
+  "hjhj": ["haha"],
+  "hahaha": ["haha"],
+  "kkkk": ["cười lớn"],
+  "hihi": ["cười"],
+  "hehe": ["cười"],
+  "xĩu": ["ngất"],
+
+  "trc": ["trước"],
+  "trước": ["trước"],
+  "sau": ["sau"],
+  "sau nè": ["sau này"],
+
+  "cx": ["cũng"],
+  "cux": ["cũng"],
+  "cũng": ["cũng"],
+  "cug": ["cũng"],
+
+  "nsao": ["nói sao"],
+  "sao": ["sao"],
+  "ss": ["so sánh"],
+  "vs": ["với"],
+  "vler": ["với lại"],
+
+  "hmu": ["hit me up", "nhắn mình"],
+  "wbu": ["what about you"],
+  "ikr": ["i know right", "đúng rồi"],
+  "brb": ["be right back"],
+  "g9": ["good night"],
+  "gn": ["good night"],
+  "gm": ["good morning"],
+  "ga": ["good afternoon"],
+
+  "omg": ["ôi mẹ ơi", "ôi trời ơi"],
+  "wtf": ["gì vậy trời"],
+  "lmao": ["cười lộn ruột"],
+  "lol": ["cười"],
+
+  "atsm": ["ảo tưởng sức mạnh"],
+  "delulu": ["ảo tưởng"],
+
+  "cts": ["chia tay"],
+  "share": ["chia sẻ"],
+  "cmt": ["comment"],
+  "rep": ["reply"],
+  "tag": ["tag"],
+
+  "đky": ["đăng ký"],
+  "đki": ["đăng ký"],
+  "đk": ["đăng ký", "được"],
+  "link": ["link"],
+
+  "acc": ["account"],
+  "nick": ["nickname"],
+  "ava": ["avatar"],
+
+  "U là trời": ["ôi trời ơi"],
+  "U là tr": ["ôi trời ơi"],
+  "trời ơi": ["trời ơi"],
+  "méo hiểu": ["không hiểu"],
+  "hiểu chết liền": ["hiểu ngay"],
+
+  "đág iu": ["đáng yêu"],
+  "đág sợ": ["đáng sợ"],
+  "đág iu thương": ["đáng yêu thương"],
+
+  "nhìu": ["nhiều"],
+  "nhieu": ["nhiều"],
+  "nhìuu": ["nhiều"],
+  "nhìuuuu": ["rất nhiều"],
+
+  "rất": ["rất"],
+  "hết sức": ["rất"],
+  "hết hồn": ["rất"],
+  "lắm": ["rất"],
+
+  "hnay": ["hôm nay"],
+  "hn": ["hôm nay"],
+  "hom nay": ["hôm nay"],
+  "mai": ["ngày mai"],
+  "mốt": ["ngày kia"],
+
+  "đág": ["đáng"],
+  "đang": ["đang"],
+  "đag": ["đang"],
+  "đung": ["đúng"],
+  "đúng": ["đúng"],
+
+  "nc": ["nói chuyện"],
+  "nch": ["nói chuyện"],
+  "nói": ["nói"],
+  "nói nhiều": ["nói nhiều"],
+
+  "pạn": ["bạn"],
+  "pạn thân": ["bạn thân"],
+  "bestie": ["bạn thân"],
+  "bést": ["bạn thân"],
+
+  "hải": ["hài"],
+  "hài hước": ["hài hước"],
+  "vl thật": ["hài thật"],
+
+  "vibe": ["cảm giác"],
+  "aura": ["khí chất"],
+
+  "flex": ["khoe"],
+  "cap": ["chụp ảnh"],
+  "ootd": ["outfit of the day"],
+  "slay": ["đỉnh", "chất"],
+
+  "ghost": ["mất tích"],
+  "ghosting": ["bơ", "mất tích"],
+  "bơ": ["phớt lờ"],
+
+  "simp": ["cày cuốc", "mê gái"],
+
+  "xàm xí": ["xàm"],
+  "xạo": ["nói xạo"],
+  "tấu hài": ["nói đùa"],
+
+  "mod": ["độ xe"],
+  "full đồ": ["đầy đủ đồ xịn"],
+
+  "gap": ["gặp"],
+  "gặp": ["gặp"],
+  "hẹn": ["hẹn"],
+  "date": ["hẹn hò"],
+
+  "cty": ["công ty"],
+  "cv": ["công việc"],
+  "làm": ["làm"],
+  "off": ["nghỉ"],
+
+  "money": ["tiền"],
+  "cá": ["tiền"],
+
+  "hun": ["hôn"],
+  "kiss": ["hôn"],
+  "hug": ["ôm"],
+
+  "xàm lồn": ["xàm"],
+  "khùng": ["điên"],
+  "dở hơi": ["điên"],
+
+  "thặc": ["thật"],
+  "thiệc": ["thật"],
+
+
+  "muốn ói": ["rất no"],
+
+  "netflix": ["xem phim"],
+  "chill": ["thư giãn"],
+  "xem phim": ["xem phim"],
+
+  "cày": ["chơi game"],
+
+  "bme": ["bố mẹ"],
+
+  "mệt mỏi": ["mệt"],
+
+  "peace": ["bình yên"],
+
+  "soái ca": ["soái ca"],
+  "hotboy": ["hot boy"],
+  "hotgirl": ["hot girl"],
+
+  "thanks": ["cảm ơn"],
+  "cám ơn": ["cảm ơn"],
+  "tks": ["cảm ơn"],
+  "sory": ["xin lỗi"],
+  "sorry": ["xin lỗi"],
+  "sr": ["xin lỗi"],
+
+  "chốt đơn": ["mua"],
+  "chốt": ["mua"],
+  "order": ["đặt hàng"],
+
+
+  "ship": ["ship"],
+  "giao hàng": ["giao hàng"],
+  "nhận hàng": ["nhận hàng"],
+
+  "đỉnh thật": ["đỉnh thật"],
+  "chuẩn bài": ["chuẩn"],
+  "chuẩn chỉnh": ["chuẩn"],
+
+  "hết sảy": ["tuyệt vời"],
+  "tuyệt zời": ["tuyệt vời"],
+  "10 điểm": ["hoàn hảo"],
+
+  "thả tym": ["thả tim"],
+  "love": ["yêu"],
+
+  "mlem": ["ngon"],
+  "mlem mlem": ["rất ngon"],
+  "delicious": ["ngon"],
+
+  "đỉnh vãi": ["rất đỉnh"],
+  "đỉnh vler": ["rất đỉnh"],
+  "đỉnh kout": ["rất đỉnh"],
+  "đỉnh chóp": ["rất đỉnh"],
+
+  "kô": ["không"],
+
+  "đkm": ["địt con mẹ"],
+  "dkmm": ["địt con mẹ mày"],
+  "dcm": ["địt con mẹ"],
+  "dcmm": ["địt con mẹ mày"],
+  "clm": ["cặc lồn mẹ"],
+  "clmm": ["cặc lồn mẹ mày"],
+  "clgt": ["cái lồn gì vậy trời"],
+  "vl": ["vãi lồn", "vãi linh hồn"],
+  "vcl": ["vãi cả lồn"],
+  "vkl": ["vãi cả lồn"],
+  "vcc": ["vãi cả cứt"],
+  "vch": ["vãi chưởng"],
+  "vailon": ["vãi lồn"],
+  "vailoz": ["vãi lồn"],
+  "vcll": ["vãi cả lồn luôn"],
+
+  "cặc": ["cặc"],
+  "cu": ["cặc"],
+  "c*": ["cặc"],
+  "kặc": ["cặc"],
+  "kak": ["cặc"],
+  "cacc": ["cặc"],
+
+  "lồn": ["lồn"],
+  "lon": ["lồn"],
+  "l*": ["lồn"],
+  "l0n": ["lồn"],
+  "l0nz": ["lồn"],
+  "l0nzz": ["lồn"],
+
+  "buồi": ["cặc"],
+  "bùi": ["cặc"],
+  "dui": ["cặc"],
+
+  "địt": ["địt"],
+  "dit": ["địt"],
+  "djt": ["địt"],
+
+  "du": ["đụ"],
+  "doo": ["đụ"],
+
+  "nứng": ["nứng"],
+  "nung": ["nứng"],
+  "nung lồn": ["nứng lồn"],
+  "nung cặc": ["nứng cặc"],
+
+  "thèm": ["thèm"],
+
+  "bím": ["âm đạo"],
+  "bím dập": ["làm tình mạnh"],
+  "xim": ["âm đạo"],
+
+  "sex": ["quan hệ tình dục"],
+  "some": ["quan hệ tình dục"],
+  "bj": ["blowjob"],
+  "oral": ["oralse"],
+  "doggy": ["tư thế doggy"],
+
+  "gai": ["gái"],
+  "gái ngành": ["gái bán dâm"],
+  "gái bay": ["gái gọi cao cấp"],
+  "gái nhảy": ["gái quán bar"],
+
+  "trai bao": ["trai bao"],
+  "pê đê": ["đồng tính nam"],
+  "pd": ["đồng tính nam"],
+  "bê đê": ["đồng tính nam"],
+  "les": ["đồng tính nữ"],
+  "bóng": ["đồng tính nam"],
+  "bóng kín": ["đồng tính nam"],
+
+  "đéo biết": ["không biết"],
+  "đéo care": ["không quan tâm"],
+  "đéo hiểu": ["không hiểu"],
+
+  "ngu": ["ngu"],
+  "nguu": ["ngu"],
+  "ngáo": ["ngáo đá"],
+  "ngáo ngáo": ["ngáo đá"],
+
+  "sml": ["sấp mặt luôn"],
+  "sấp mặt": ["sấp mặt"],
+  "xỉu": ["ngất"],
+  "xỉu up xỉu down": ["cười ngất"],
+
+  "đỉnh": ["đỉnh"],
+  "đỉnh cao": ["đỉnh cao"],
+  "đỉnh của chóp": ["cao nhất"],
+  "đỉnh vcl": ["rất đỉnh"],
+
+  "óc chó": ["óc chó"],
+  "óc cặc": ["óc cặc"],
+  "óc chóa": ["óc chó"],
+
+  "thằng": ["thằng"],
+  "con": ["con"],
+  "đĩ": ["đĩ"],
+  "cave": ["đĩ"],
+
+  "mẹ m": ["mẹ mày"],
+  "me mày": ["mẹ mày"],
+
+  "đjt": ["địt"],
+  "đjt mẹ mày": ["địt mẹ mày"],
+  "địt mẹ": ["địt mẹ"],
+
+  "loz": ["lồn"],
+  "lồn mẹ mày": ["lồn mẹ mày"],
+  "lmm": ["lồn mẹ mày"],
+
+  "cc": ["cặc", "cứt"],
+  "ccc": ["cặc"],
+
+  "đù": ["đụ"],
+  "đù má": ["đụ má"],
+  "đù mẹ": ["đụ mẹ"],
+
+  "đĩ thỏa": ["điếm thỏa"],
+
+  "chịch": ["quan hệ"],
+  "chịch xã giao": ["quan hệ không tình cảm"],
+  "đụ": ["quan hệ"],
+  "đụ nhau": ["quan hệ"],
+
+  "bắn tinh": ["xuất tinh"],
+  "bắn đầy lồn": ["xuất tinh vào trong"],
+
+  "múp": ["mũm mĩm", "mông to"],
+  "múp máp": ["mông to"],
+  "mông": ["mông"],
+  "vú": ["vú"],
+  "bầu": ["vú"],
+  "xệ": ["vú xệ"],
+
+  "bướm": ["âm đạo"],
+  "bím bướm": ["âm đạo"],
+
+  "húp bướm": ["oral sex nữ"],
+  "liếm": ["liếm"],
+  "liếm lồn": ["liếm lồn"],
+  "liếm cu": ["liếm cặc"],
+
+  "tự sướng": ["thủ dâm"],
+  "quay tay": ["thủ dâm nam"],
+  "quay phile": ["xem phim sex"],
+
+  "phim đen": ["phim sex"],
+  "phim con heo": ["phim sex"],
+  "phim 18+": ["phim sex"],
+
+  "nứng lồn": ["nứng"],
+  "nứng cặc": ["nứng"],
+  "thèm cặc": ["thèm quan hệ"],
+  "thèm lồn": ["thèm quan hệ"],
+
+  "đéo mẹ": ["địt mẹ"],
+  "mẹ kiếp": ["mẹ kiếp"],
+
+  "đĩ ngựa": ["gái chơi bời"],
+  "gà": ["gái mới vào nghề"],
+  "gà mờ": ["non tay"],
+
+  "sugar daddy": ["bố nuôi"],
+  "sugar mommy": ["mẹ nuôi"],
+
+  "bú": ["bú"],
+  "bú cặc": ["oral sex nam"],
+  "bú cu": ["oral sex nam"],
+  "mút": ["oral sex"],
+
+  "đít": ["đít"],
+  "chơi đít": ["quan hệ hậu môn"],
+  "đụ đít": ["quan hệ hậu môn"],
+
+  "bắn phá": ["quan hệ mạnh bạo"],
+  "dập": ["quan hệ mạnh"],
+  "nắc": ["quan hệ"],
+
+  "đồ đĩ": ["đồ điếm"],
+
+  "mặt lồn": ["mặt xấu"],
+  "mặt cặc": ["mặt xấu"],
+  "đầu buồi": ["đầu cặc"],
+
+  "đẻ": ["sinh con"],
+  "đẻ hoang": ["con ngoài giá thú"],
+  "con rơi": ["con ngoài giá thú"],
+
+  "bố láo": ["hỗn láo"],
+  "bố láo bố đời": ["hỗn hào"],
+
+  "đéo chịu nổi": ["không chịu nổi"],
+  "vãi đái": ["sợ vãi"],
+  "vãi tè": ["sợ vãi"],
+
+  "cứt": ["cứt"],
+  "ỉa": ["đái"],
+  "đái": ["đái"],
+  "đái bậy": ["đái bậy"],
+
+  "đéo": ["không"],
+  "đéo gì": ["không gì"],
+  "đéo cần": ["không cần"],
+
+  "thằng lồn": ["thằng ngu"],
+  "con lồn": ["con ngu"],
+  "đầu lồn": ["đầu ngu"],
+
+  "má": ["mẹ"],
+  "má mày": ["mẹ mày"],
+  "mẹ mày": ["mẹ mày"],
+  "wth": ["gì vậy"],
+  "wtff": ["gì vậy trời"],
+  "tf": ["đéo gì"],
+
+  "adm": ["admin"],
+  "own": ["owner"],
+
+  "ban": ["cấm"],
+  "mute": ["cấm nói"],
+
+  "stv": ["sinh viên"],
+  "dh": ["đại học"],
+  "cd": ["cao đẳng"],
+  "thpt": ["trung học phổ thông"],
+
+  "pass": ["mật khẩu"],
+  "mk fb": ["mật khẩu facebook"],
+  "nick clone": ["nick ảo"],
+
+  "check var": ["check thông tin"],
+  "var": ["verify"],
+  "via": ["tài khoản cũ"],
+
+  "buff like": ["tăng like"],
+  "buff cmt": ["tăng comment"],
+  "seeding": ["cày view"],
+
+  "tool": ["phần mềm hack"],
+  "reg": ["đăng ký"],
+  "reg acc": ["tạo tài khoản"],
+
+  "up": ["đăng"],
+  "up stt": ["đăng status"],
+  "đăng story": ["đăng story"],
+
+  "view": ["lượt xem"],
+  "reach": ["lượt tiếp cận"],
+  "inter": ["tương tác"],
+
+  "shopee": ["shopee"],
+  "lazada": ["lazada"],
+  "tiki": ["tiki"],
+
+  "voucher": ["mã giảm giá"],
+  "sale": ["giảm giá"],
+  "flash sale": ["sale nhanh"],
+
+  "checkin": ["điểm danh"],
+  "nhiệm vụ": ["task"],
+  "farm": ["cày cuốc"],
+
+  "free fire": ["free fire"],
+  "lien quan": ["liên quân"],
+  "pubg": ["pubg"],
+  "valo": ["valorant"],
+
+  "bo": ["bồ", "người yêu"],
+  "bồ cũ": ["người yêu cũ"],
+  "vợ": ["vợ"],
+  "chồng": ["chồng"],
+  "vợ tao": ["vợ tao"],
+
+  "gẹo": ["thả thính"],
+  "thả thính": ["tán tỉnh"],
+  "cưa": ["tán"],
+
+  "đá lưỡi": ["hôn sâu"],
+  "tongue kiss": ["hôn lưỡi"],
+
+  "độ xe": ["độ xe"],
+  "exciter": ["exciter"],
+  "wave": ["wave"],
+  "vario": ["vario"],
+
+  "rap": ["rap"],
+  "diss": ["chửi bằng rap"],
+  "beef": ["xung đột"],
+
+  "viral": ["lan truyền"],
+  "trend": ["xu hướng"],
+  "hot trend": ["xu hướng hot"],
+
+  "drama": ["drama"],
+  "tea": ["tin đồn"],
+  "spill tea": ["kể drama"],
+
+  "ratio": ["bị ném đá"],
+  "ratioed": ["bị cộng đồng ném đá"],
+
+  "ratio mày": ["mày bị ném đá rồi"],
+
+  "based": ["chuẩn", "đỉnh"],
+  "cringe": ["gây lúng túng", "nhột"],
+  "mid": ["trung bình"],
+  "peak": ["đỉnh cao"],
+
+  "goat": ["vĩ đại nhất"],
+  "sigma": ["alpha nam"],
+
+  "red flag": ["dấu hiệu nguy hiểm"],
+  "green flag": ["dấu hiệu tốt"],
+
+  "ick": ["hết hứng"],
+  "the ick": ["hết cảm tình"],
+
+  "situationship": ["mối quan hệ mập mờ"],
+
+  "talking stage": ["đang tìm hiểu"],
+
+  "ben": ["bến"],
+  "đi bến": ["đi chơi xa"],
+
+  "đi khách": ["làm cave"],
+  "đi tour": ["làm cave cao cấp"],
+
+  "300": ["300k 1 lần"],
+  "500": ["500k qua đêm"],
+  "overnight": ["qua đêm"],
+
+  "ml": ["mấy lâu"],
+  "ms": ["mới đây"],
+  "msao": ["mới sao"],
+
+  "hen": ["hẹn"],
+  "hẹn giờ": ["giờ hẹn"],
+
+  "đẹp zai": ["đẹp trai"],
+  "đẹp zai vcl": ["đẹp trai vãi"],
+
+  "body": ["vóc dáng"],
+  "6 múi": ["cơ bụng 6 múi"],
+  "gym": ["tập gym"],
+
+  "đẻ thuê": ["mang thai hộ"],
+  "bán tinh": ["bán tinh trùng"],
+
+  "cuck": ["bị cắm sừng"],
+  "cuckold": ["bị cắm sừng"],
+
+  "net": ["internet"],
+
+  "dcmm lag": ["địt cụ mày lag"],
+  "lác": ["lag"],
+
+  "af": ["as fuck", "vãi"],
+  "vcl af": ["vãi cả lồn"],
+
+  "dead": ["chết cười"],
+  "t chết": ["tao chết"],
+
+  "pose": ["tạo dáng"],
+
+  "filter": ["lọc"],
+  "faceapp": ["app chỉnh mặt"],
+
+  "deepfake": ["video giả"],
+
+  "onlyfans": ["onlyfans"],
+  "of": ["onlyfans"],
+  "leake": ["lộ clip"],
+
+  "clip nóng": ["clip sex"],
+  "hot girl": ["gái xinh"],
+  "hot boy": ["trai đẹp"],
+
+  "gái xinh": ["gái đẹp"],
+  "trai đẹp": ["trai đẹp"],
+
+  "đỉnh cao vcl": ["quá đỉnh"],
+  "đỉnh cao của chóp": ["cao nhất"],
+
+  "thằng chó": ["thằng khốn"],
+  "con chó": ["con khốn"],
+
+  "đầu đất": ["ngu"],
+  "não phẳng": ["ngu"],
+
+  "đầu gối": ["ngu"],
+  "não cá vàng": ["hay quên"],
+
+  "đầu đinh": ["đầu cặc"],
+
+  "mặt chó": ["mặt xấu"],
+
+  "cười ỉa": ["cười nhiều quá"],
+  "cười rụng trứng": ["cười nhiều"],
+
+  "đái ra máu": ["sốc"],
+  "đái ra quần": ["sợ"],
+
+  "vãi linh hồn": ["vãi"],
+
+  "đỉnh cao vcl luôn á": ["quá đỉnh"],
+
+  "ok luôn": ["được luôn"],
+  "đi luôn": ["đi ngay"],
+  "chốt luôn": ["mua luôn"],
+
+  "qtâm": ["quan tâm"],
+  "qtam": ["quan tâm"],
+
+  "bth": ["bình thường"],
+  "bt": ["bình thường"],
+  
+  "đaqtj": ["cài đặt"],
+  "đatj": ["cài đặt"],
+
+  "sv": ["sinh viên", "súc vật"],
+  "s.v": ["sinh viên"],
+
+  "ppt": ["powerpoint"],
+  "túm lại": ["tóm lại"],
+  "nma": ["nhưng mà"],
+  "đt": ["điện thoại"],
+  "đtdd": ["điện thoại di động"],
+  "đthoại": ["điện thoại"],
+  "prm": ["pro max"],
+  "Vaizzz": ["vãi"],
+  "vlz": ["vãi lồn"],
+  "vlzz": ["vãi lồn"]
+
+}
